@@ -1,14 +1,10 @@
-# medical-library
+## Cloud Medical Library
 A simple idea for a shared cloud library where medical students can find lectures, summaries, and past papers in one organized place.
-
-# Cloud Medical Library
-A shared cloud space for medical school materials.
+So, Students can easily access to their materials without being distracted by multiple places. 
 
 ## The Problem
-Medical students receive lectures, summaries, and past papers through many
-different channels such as chat groups and social media. Files get lost,
-old versions circulate, and students waste time searching for the right
-material before exams.
+Medical students receive lectures, summaries, and past papers through many different channels such as chat groups and social media.
+Files get lost, old versions circulate, and students waste time searching for the right material before exams.
 
 ## Proposed Idea
 - A single shared cloud library for medical school materials.
@@ -28,8 +24,8 @@ material before exams.
 3. Improves fairness because every student has the same access.
 
 ## Note
-This is a conceptual idea only. No application is built, and no real
-patient data or personal data is used.
+This is a conceptual idea only. No application is built, and no real patient data or personal data is used.
 
-## Auther
+## Authors
 Esraa Hamdy Mohamed Hassan
+Mariam Esmail Saber Abu Afaia
