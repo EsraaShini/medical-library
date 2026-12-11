@@ -27,5 +27,5 @@ Files get lost, old versions circulate, and students waste time searching for th
 This is a conceptual idea only. No application is built, and no real patient data or personal data is used.
 
 ## Authors
-Esraa Hamdy Mohamed Hassan
-Mariam Esmail Saber Abu Afaia
+- Esraa Hamdy Mohamed Hassan
+- Mariam Esmail Saber Abu Afaia
