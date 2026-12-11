@@ -13,5 +13,5 @@ A simple idea for a shared cloud library where medical students can find lecture
 5. **Better exam preparation:** past papers and summaries are easy to find when students need them most.
 
 ## Author
-Esraa Hamdy Mohamed Hassan
-Mariam Esmail Saber Abu Afaia
+- Esraa Hamdy Mohamed Hassan
+- Mariam Esmail Saber Abu Afaia
