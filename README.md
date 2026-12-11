@@ -11,3 +11,7 @@ A simple idea for a shared cloud library where medical students can find lecture
 3. **Reliable content:** materials are reviewed and approved by instructors or teaching assistants.
 4. **Fair access:** every student gets the same materials at the same time.
 5. **Better exam preparation:** past papers and summaries are easy to find when students need them most.
+
+## Author
+Esraa Hamdy Mohamed Hassan
+Mariam Esmail Saber Abu Afaia
